@@ -221,10 +221,11 @@ __marimo__/
 .idea/
 .vscode/
 
-# Model files
+# Model files (release the trained inductor model explicitly)
 *.pth
 *.pt
 *.sd
+!2_Model_test/best_model_Hybrid_FNN.pth
 
 # Archives (redundant)
 /*.zip
